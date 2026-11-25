@@ -81,4 +81,4 @@ Avec Claude Code dans ce dépôt, il suffit de décrire l'évolution : les règl
 
 ## Fiche en ligne
 
-Une fiche consultable de Socle (couleurs, typographie, espacements, chaque composant avec son aperçu et ses règles) existe aussi sous forme d'artefact Claude. Elle reflète la version 1.0.0 et se resynchronise à la demande depuis ce dépôt.
+Une fiche consultable de Socle (couleurs, typographie, espacements, chaque composant avec son aperçu et ses règles) existe aussi sous forme d'artefact Claude. Elle ne se met pas à jour toute seule : elle se resynchronise à la demande depuis ce dépôt, après chaque nouvelle version.
