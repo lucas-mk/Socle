@@ -4,7 +4,7 @@ Format : une section par version, la plus récente en haut. Pour un changement c
 
 ## 1.0.0 — 2026-11-25
 
-Première version, extraite du kit Trame UX (`design-system/socle/`, commit `30784ed` de UX-Framing).
+Première version, extraite du kit Trame (`design-system/socle/`, commit `30784ed` de UX-Framing).
 
 - 48 tokens : 19 couleurs, polices, 6 tailles de texte, 3 graisses, 2 interlignages, 8 espacements, 4 arrondis, 2 ombres, 2 dimensions.
 - 45 classes `ui-*` : mise en page, contenus, boutons, formulaires, retours, données et navigation, annotations de maquette, accessibilité.

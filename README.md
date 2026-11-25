@@ -1,6 +1,6 @@
 # Socle
 
-**Socle est le design system commun à tous les projets [Trame UX](https://github.com/lucas-mk/UX-Framing).** Il fixe la forme et le fonctionnement des composants d'interface (boutons, champs, alertes, tableaux…). Chaque projet lui donne l'apparence de sa marque avec une charte, sans toucher aux composants.
+**Socle est le design system commun à tous les projets [Trame](https://github.com/lucas-mk/UX-Framing).** Il fixe la forme et le fonctionnement des composants d'interface (boutons, champs, alertes, tableaux…). Chaque projet lui donne l'apparence de sa marque avec une charte, sans toucher aux composants.
 
 Ce dépôt est la **source officielle** de Socle : c'est ici, et seulement ici, que Socle évolue. Les projets en embarquent une copie d'une version donnée, qu'ils ne modifient pas.
 
@@ -14,7 +14,7 @@ Le dossier `socle/` est exactement ce qui est copié dans un projet (`design-sys
 |---------|---------|
 | `socle/tokens.json` | Les valeurs de base : couleurs, polices, tailles, espacements, arrondis, ombres (format standard DTCG). Il déclare aussi la version de Socle, les groupes que la charte d'un projet a le droit de modifier, et les paires de couleurs dont le contraste est vérifié. |
 | `socle/components.css` | Le code des composants, uniquement à base de ces valeurs (aucune couleur écrite en dur). |
-| `socle/catalogue.md` | La liste des composants autorisés, avec leur rôle et leurs règles d'usage. C'est la liste fermée que l'IA et les garde-fous de Trame UX utilisent. |
+| `socle/catalogue.md` | La liste des composants autorisés, avec leur rôle et leurs règles d'usage. C'est la liste fermée que l'IA et les garde-fous de Trame utilisent. |
 | `socle/showcase.html` | La vitrine : tous les composants sur une page. |
 
 Le reste du dépôt sert à le faire évoluer : `scripts/verifier.py` (contrôles), `build/` (aperçu généré), `CHANGELOG.md` (historique des versions).
@@ -33,7 +33,7 @@ puis ouvre `socle/showcase.html` dans ton navigateur (double-clic). Tu vois Socl
 |---|---|
 | Couleurs, polices, graisses, arrondis, ombres, espacements | La taille minimale des zones cliquables (44 px), l'échelle de texte, la structure des composants, la liste des composants |
 
-Cette liste est déclarée dans `socle/tokens.json` (`$extensions["trame.surchargeable"]`) et appliquée par Trame UX.
+Cette liste est déclarée dans `socle/tokens.json` (`$extensions["trame.surchargeable"]`) et appliquée par Trame.
 
 ## Versions
 
@@ -50,7 +50,7 @@ Chaque version publiée a :
 2. une entrée dans `CHANGELOG.md` qui dit ce qui change et, pour un changement cassant, quoi faire dans un projet ;
 3. une étiquette Git `vX.Y.Z` (sur GitHub : « Releases », puis « Draft a new release »).
 
-## Mettre à jour Socle dans un projet Trame UX
+## Mettre à jour Socle dans un projet Trame
 
 Dans le dossier du projet, en remplaçant `v1.0.0` par la version voulue :
 

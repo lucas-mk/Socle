@@ -1,6 +1,6 @@
 # Socle — instructions pour Claude
 
-Ce dépôt est la source officielle de Socle, le design system commun aux projets Trame UX. Ici, et seulement ici, tu peux modifier Socle.
+Ce dépôt est la source officielle de Socle, le design system commun aux projets Trame. Ici, et seulement ici, tu peux modifier Socle.
 
 ## Langue
 Converse en français. Documentation et commentaires en français.
