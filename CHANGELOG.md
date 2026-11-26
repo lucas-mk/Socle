@@ -2,6 +2,20 @@
 
 Format : une section par version, la plus récente en haut. Pour un changement cassant, dire quoi faire dans un projet.
 
+## 1.2.0 — 2026-11-26
+
+Nouvelle apparence « douce et arrondie » (direction B), sans changement cassant : aucun token ni aucune classe renommés.
+
+- **Couleurs** : prune comme couleur de marque (`color-primary`), gris légèrement teintés, nouveau token `color-page` pour le fond de page derrière les cartes.
+- **Typographie** : Plus Jakarta Sans (chargée depuis Google Fonts, police système sans connexion), titres en extra-gras (`font-weight-extrabold`, nouveau), interlettrage resserré.
+- **Formes** : arrondis plus généreux (8, 12, 20 px), boutons en pilule, ombres douces sur deux couches.
+- **Icônes** : nouvelle classe `ui-icon` pour un SVG à trait (jeu conseillé : Lucide), utilisable dans les boutons, la navigation, les alertes, les erreurs, les états vides.
+- **Nouveaux composants** : tailles de bouton (`ui-btn--sm`, `ui-btn--lg`), champ avec icône (`ui-input-group`), compteur (`ui-count`).
+- **Retouches** : alertes avec icône et titre au lieu de la barre latérale, badges avec pastille, anneau de focus décalé, états de survol et d'appui, lignes de tableau surlignées au survol, squelette de chargement animé (coupé si l'utilisateur limite les animations), fil d'Ariane avec chevrons.
+- 5 paires de contraste ajoutées (texte, texte secondaire et couleur de marque sur le fond de page et sur le fond de marque).
+
+Dans un projet : mise à jour sans risque, mais l'apparence change. Si le projet a une charte (`design-system/projet/tokens.json`), ses couleurs et polices restent prioritaires ; vérifie le rendu dans la vitrine.
+
 ## 1.1.0 — 2026-11-25
 
 Ajout de composants de base, sans changement cassant.

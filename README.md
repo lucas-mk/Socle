@@ -52,10 +52,10 @@ Chaque version publiée a :
 
 ## Mettre à jour Socle dans un projet Trame
 
-Dans le dossier du projet, en remplaçant `v1.1.0` par la version voulue :
+Dans le dossier du projet, en remplaçant `v1.2.0` par la version voulue :
 
 ```bash
-git clone --depth 1 --branch v1.1.0 https://github.com/lucas-mk/Socle /tmp/socle
+git clone --depth 1 --branch v1.2.0 https://github.com/lucas-mk/Socle /tmp/socle
 rm -rf design-system/socle
 cp -r /tmp/socle/socle design-system/socle
 python3 scripts/build_tokens.py
